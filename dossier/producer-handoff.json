@@ -1,0 +1,2223 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "schema": "qualia.anatomy.producer-handoff/v1",
+  "job": "URO-KIDNEY",
+  "assetId": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2",
+  "producer": "w74-p5-uro-bilateral-kidneys-calyces-ureters",
+  "memberKey": "outputs/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.10d",
+  "scope": "Synthetic bilateral adult kidneys, cutaway renal cortical and medullary anatomy, renal collecting systems, abdominal ureter courses and separate hilar arterial and venous reference segments in one metre frame. Exact controls and the named finite same-frame sources retain anatomically distinct physical lumen walls.",
+  "openScope": "Finite teaching endpoints at the abdominal ureters and the sampled renal hilar vessels. Intrarenal vascular microcirculation, aorta and vena cava, pelvic ureters and bladder are outside this specimen. The ureteric contraction is a prescribed geometrical demonstration. Clinical, privacy, live visitor and external validation holds remain. Whole-system 56-grid signs are contextual and can alias through thin walls. The physical lumen mesh and matched native section witnesses define the sampled paths. The right proximal signed grid has a measured lateral sampling shortcut through tissue. Its independently bounded distal field, true bilateral native section picks, shared positive overlap, and physically guarded route are provided.",
+  "reopenMatch": true,
+  "threeViews": {
+    "front": {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/preview/front-view-assumed.png",
+      "sha256": "d8feaa50703be06360b4f42530ef33e5cb747622773b749a1159d696fb96aa3e",
+      "bytes": 314697
+    },
+    "side": {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/preview/side-view-assumed.png",
+      "sha256": "2ae58cea93033584640ef127c64edafded90f52a26653f58a0d331b98c702c5e",
+      "bytes": 181484
+    },
+    "threeQuarter": {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/preview/three-quarter-view-assumed.png",
+      "sha256": "e88778d0100294f7276481e073a296d2b226a6d70e85549cbea057f09203e165",
+      "bytes": 332160
+    }
+  },
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/strict/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.hmc",
+    "sha256": "1c8d9f4c1de7234d9c637f3f6016c76aaef6270ffbd0e89599a250d460b15927",
+    "bytes": 29616088
+  },
+  "targetReviews": {
+    "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2#bilateral-pelvicalyceal-urinary-collecting-lumen": {
+      "mode": "enclosed",
+      "member": "outputs/sections/urinary_left_croprefine-coronal-bilateral-pelvicalyceal-pyramids.json",
+      "sourceSha256": "964b8b51ba4f9ab87161048436f0c17a9755057c4b1ddc38ed22b0bd922820bb",
+      "genuineLumenTriangles": 9177,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 693,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.sdfb",
+          "sha256": "6b5947e655807cbf004a50c34c3fd16b15a16e3b422419ce6337047bbd22da48",
+          "bytes": 1153216
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.10d",
+          "sha256": "964b8b51ba4f9ab87161048436f0c17a9755057c4b1ddc38ed22b0bd922820bb",
+          "bytes": 1223360
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/sections/urinary_left_croprefine-coronal-bilateral-pelvicalyceal-pyramids.json",
+          "sha256": "c136199d3ac42914ff80fc11386dddd6b23d48596a5d1ed0723b3abfdefee6a1",
+          "bytes": 1351
+        },
+        "planeABCD": [
+          0.0,
+          0.0,
+          1.0,
+          0.006
+        ],
+        "wallTriangles": 30106,
+        "rawLumenTriangles": 9870,
+        "trianglesWithAllVerticesInRealLumen": 9177,
+        "excludedBoundaryTriangles": 693,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 9870,
+            "centroidInsideRealFluid": 9831
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          1004.2750424340501
+        ]
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/bilateral-signed-paths.json",
+          "sha256": "727f3a86f56b9a8389ef6961146f59e445504ec3b1a45515de483e0d1caeb522",
+          "bytes": 437721
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/registered-three-plane-cuts.json",
+          "sha256": "ad9087b14aef2d6e77034f3352e4ce50100fcc5a3b551bccd83efc4f0e1c3d62",
+          "bytes": 35885
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/native-geometry-proof.json",
+          "sha256": "5d6e9a0fe30260bb6e4dd77455c37d2e3f503d90050f818c94a37bf40f9c2eb0",
+          "bytes": 11822
+        }
+      ],
+      "supportingRegisteredPicks": [
+        {
+          "source": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.10d",
+            "sha256": "964b8b51ba4f9ab87161048436f0c17a9755057c4b1ddc38ed22b0bd922820bb",
+            "bytes": 1223360
+          },
+          "descriptor": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/sections/urinary_left_croprefine-axial-renal-hilum-pelvis.json",
+            "sha256": "e408cf7652a4d50399f7488c8ae36d15384a7417e029202bb8fe2c79d7e7fce3",
+            "bytes": 1351
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2#bilateral-pelvicalyceal-urinary-collecting-lumen",
+          "side": "left",
+          "plane": [
+            0.0,
+            1.0,
+            0.0,
+            -0.006
+          ],
+          "reportedLumenTriangles": 2776,
+          "reportedWallTriangles": 27604,
+          "physicalContours": {
+            "openVertices": 0,
+            "wallAndCavityContourCount": 2,
+            "cavities": [
+              {
+                "centroidM": [
+                  0.0643729986547604,
+                  0.006,
+                  -0.005457461975153575
+                ],
+                "areaMm2": 137.02551331975002
+              }
+            ],
+            "allContourAreasMm2": [
+              1566.4086818593,
+              137.02551331975002
+            ]
+          },
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.sdfb",
+              "sha256": "6b5947e655807cbf004a50c34c3fd16b15a16e3b422419ce6337047bbd22da48",
+              "bytes": 1153216
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.10d",
+              "sha256": "964b8b51ba4f9ab87161048436f0c17a9755057c4b1ddc38ed22b0bd922820bb",
+              "bytes": 1223360
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/sections/urinary_left_croprefine-axial-renal-hilum-pelvis.json",
+              "sha256": "e408cf7652a4d50399f7488c8ae36d15384a7417e029202bb8fe2c79d7e7fce3",
+              "bytes": 1351
+            },
+            "planeABCD": [
+              0.0,
+              1.0,
+              0.0,
+              -0.006
+            ],
+            "wallTriangles": 27604,
+            "rawLumenTriangles": 2776,
+            "trianglesWithAllVerticesInRealLumen": 2625,
+            "excludedBoundaryTriangles": 151,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 2776,
+                "centroidInsideRealFluid": 2764
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              137.02551331975002
+            ]
+          }
+        },
+        {
+          "source": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.10d",
+            "sha256": "964b8b51ba4f9ab87161048436f0c17a9755057c4b1ddc38ed22b0bd922820bb",
+            "bytes": 1223360
+          },
+          "descriptor": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/sections/urinary_left_croprefine-coronal-bilateral-pelvicalyceal-pyramids.json",
+            "sha256": "c136199d3ac42914ff80fc11386dddd6b23d48596a5d1ed0723b3abfdefee6a1",
+            "bytes": 1351
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2#bilateral-pelvicalyceal-urinary-collecting-lumen",
+          "side": "left",
+          "plane": [
+            0.0,
+            0.0,
+            1.0,
+            0.006
+          ],
+          "reportedLumenTriangles": 9870,
+          "reportedWallTriangles": 30106,
+          "physicalContours": {
+            "openVertices": 0,
+            "wallAndCavityContourCount": 2,
+            "cavities": [
+              {
+                "centroidM": [
+                  0.0688811534452352,
+                  0.004272712967523228,
+                  -0.006
+                ],
+                "areaMm2": 1004.2750424340501
+              }
+            ],
+            "allContourAreasMm2": [
+              4279.3607377228,
+              1004.2750424340501
+            ]
+          },
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.sdfb",
+              "sha256": "6b5947e655807cbf004a50c34c3fd16b15a16e3b422419ce6337047bbd22da48",
+              "bytes": 1153216
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.10d",
+              "sha256": "964b8b51ba4f9ab87161048436f0c17a9755057c4b1ddc38ed22b0bd922820bb",
+              "bytes": 1223360
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/sections/urinary_left_croprefine-coronal-bilateral-pelvicalyceal-pyramids.json",
+              "sha256": "c136199d3ac42914ff80fc11386dddd6b23d48596a5d1ed0723b3abfdefee6a1",
+              "bytes": 1351
+            },
+            "planeABCD": [
+              0.0,
+              0.0,
+              1.0,
+              0.006
+            ],
+            "wallTriangles": 30106,
+            "rawLumenTriangles": 9870,
+            "trianglesWithAllVerticesInRealLumen": 9177,
+            "excludedBoundaryTriangles": 693,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 9870,
+                "centroidInsideRealFluid": 9831
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              1004.2750424340501
+            ]
+          }
+        },
+        {
+          "source": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.10d",
+            "sha256": "964b8b51ba4f9ab87161048436f0c17a9755057c4b1ddc38ed22b0bd922820bb",
+            "bytes": 1223360
+          },
+          "descriptor": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/sections/urinary_left_croprefine-sagittal-kidney-calyces-ureter.json",
+            "sha256": "6d8e59c5fe26db59acb500d0d484ba8fb5eb4867393d2135e5b7f51b5b50e7e1",
+            "bytes": 1352
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2#bilateral-pelvicalyceal-urinary-collecting-lumen",
+          "side": "left",
+          "plane": [
+            1.0,
+            0.0,
+            0.0,
+            -0.066
+          ],
+          "reportedLumenTriangles": 2338,
+          "reportedWallTriangles": 34490,
+          "physicalContours": {
+            "openVertices": 0,
+            "wallAndCavityContourCount": 5,
+            "cavities": [
+              {
+                "centroidM": [
+                  0.066,
+                  -0.00401768961401182,
+                  -0.005991186105710433
+                ],
+                "areaMm2": 10.79205833125
+              },
+              {
+                "centroidM": [
+                  0.066,
+                  0.004235635104864648,
+                  -0.00554348057788479
+                ],
+                "areaMm2": 99.14103389030001
+              },
+              {
+                "centroidM": [
+                  0.066,
+                  0.017949924472591885,
+                  -0.0050428225158294995
+                ],
+                "areaMm2": 69.88490010215
+              }
+            ],
+            "allContourAreasMm2": [
+              892.3615360370501,
+              2322.3057234726,
+              10.79205833125,
+              99.14103389030001,
+              69.88490010215
+            ]
+          },
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.sdfb",
+              "sha256": "6b5947e655807cbf004a50c34c3fd16b15a16e3b422419ce6337047bbd22da48",
+              "bytes": 1153216
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.10d",
+              "sha256": "964b8b51ba4f9ab87161048436f0c17a9755057c4b1ddc38ed22b0bd922820bb",
+              "bytes": 1223360
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/sections/urinary_left_croprefine-sagittal-kidney-calyces-ureter.json",
+              "sha256": "6d8e59c5fe26db59acb500d0d484ba8fb5eb4867393d2135e5b7f51b5b50e7e1",
+              "bytes": 1352
+            },
+            "planeABCD": [
+              1.0,
+              0.0,
+              0.0,
+              -0.066
+            ],
+            "wallTriangles": 34490,
+            "rawLumenTriangles": 2338,
+            "trianglesWithAllVerticesInRealLumen": 2100,
+            "excludedBoundaryTriangles": 238,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 190,
+                "centroidInsideRealFluid": 190
+              },
+              {
+                "nativeTriangles": 1222,
+                "centroidInsideRealFluid": 1212
+              },
+              {
+                "nativeTriangles": 926,
+                "centroidInsideRealFluid": 924
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              10.79205833125,
+              99.14103389030001,
+              69.88490010215
+            ]
+          }
+        },
+        {
+          "source": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/export/urinary_right_croprefine.10d",
+            "sha256": "d4b4c7e0ed29773a6e8047e4c8c993ee36c400c3379e6bf2d2ff0f39d8067ab6",
+            "bytes": 1230272
+          },
+          "descriptor": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/export/sections/urinary_right_croprefine-axial-renal-hilum-pelvis.json",
+            "sha256": "7bcac5ab244ef670ed321ac6227f9f7f7fc44140a1f7f450e04be885fe15961e",
+            "bytes": 1354
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2#bilateral-pelvicalyceal-urinary-collecting-lumen",
+          "side": "right",
+          "plane": [
+            0.0,
+            1.0,
+            0.0,
+            -0.006
+          ],
+          "reportedLumenTriangles": 1776,
+          "reportedWallTriangles": 27334,
+          "physicalContours": {
+            "openVertices": 0,
+            "wallAndCavityContourCount": 2,
+            "cavities": [
+              {
+                "centroidM": [
+                  -0.06692745400771699,
+                  0.006,
+                  -0.004897516251437183
+                ],
+                "areaMm2": 82.47260368375001
+              }
+            ],
+            "allContourAreasMm2": [
+              1412.5850408309,
+              82.47260368375001
+            ]
+          },
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/export/urinary_right_croprefine.sdfb",
+              "sha256": "e476b4ed16f5066b65576db15cf2878b4212abea2fa3172611777302b99d8cab",
+              "bytes": 1160128
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/export/urinary_right_croprefine.10d",
+              "sha256": "d4b4c7e0ed29773a6e8047e4c8c993ee36c400c3379e6bf2d2ff0f39d8067ab6",
+              "bytes": 1230272
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/export/sections/urinary_right_croprefine-axial-renal-hilum-pelvis.json",
+              "sha256": "7bcac5ab244ef670ed321ac6227f9f7f7fc44140a1f7f450e04be885fe15961e",
+              "bytes": 1354
+            },
+            "planeABCD": [
+              0.0,
+              1.0,
+              0.0,
+              -0.006
+            ],
+            "wallTriangles": 27334,
+            "rawLumenTriangles": 1776,
+            "trianglesWithAllVerticesInRealLumen": 1702,
+            "excludedBoundaryTriangles": 74,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 1776,
+                "centroidInsideRealFluid": 1773
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              82.47260368375001
+            ]
+          }
+        }
+      ]
+    },
+    "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2#renal-hilar-arteriovenous-vascular-lumen": {
+      "mode": "enclosed",
+      "member": "outputs/sections/vascular_left_vein-coronal-left-renal-vein-axial-course.json",
+      "sourceSha256": "88236eb88013d0e600bbc6ba572a40c403fe8988ad3297beaece61d88bfc5ebc",
+      "genuineLumenTriangles": 3965,
+      "offTargetComponents": 0,
+      "excludedBoundaryTriangles": 67,
+      "boundaryComparison": {
+        "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+        "license": "CC BY-NC-ND 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/vascular_left_vein.sdfb",
+          "sha256": "267ca4974ce0463791b59459885ba2838051955f753b58c56954e2d1d43733ef",
+          "bytes": 221248
+        },
+        "leaf": {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/vascular_left_vein.10d",
+          "sha256": "88236eb88013d0e600bbc6ba572a40c403fe8988ad3297beaece61d88bfc5ebc",
+          "bytes": 237504
+        },
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/sections/vascular_left_vein-coronal-left-renal-vein-axial-course.json",
+          "sha256": "7fa9297c56ac81f55e2c7a9d2522260650e62f20f4dbd9767583196bd9332d5b",
+          "bytes": 1329
+        },
+        "planeABCD": [
+          0.0,
+          0.0,
+          1.0,
+          -0.014
+        ],
+        "wallTriangles": 4304,
+        "rawLumenTriangles": 4032,
+        "trianglesWithAllVerticesInRealLumen": 3965,
+        "excludedBoundaryTriangles": 67,
+        "closedNativeComponents": [
+          {
+            "nativeTriangles": 4032,
+            "centroidInsideRealFluid": 4032
+          }
+        ],
+        "offTargetComponents": 0,
+        "exactNativeAreasMm2": [
+          210.75766941005
+        ]
+      },
+      "artifacts": [
+        {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/bilateral-signed-paths.json",
+          "sha256": "727f3a86f56b9a8389ef6961146f59e445504ec3b1a45515de483e0d1caeb522",
+          "bytes": 437721
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/registered-three-plane-cuts.json",
+          "sha256": "ad9087b14aef2d6e77034f3352e4ce50100fcc5a3b551bccd83efc4f0e1c3d62",
+          "bytes": 35885
+        },
+        {
+          "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/native-geometry-proof.json",
+          "sha256": "5d6e9a0fe30260bb6e4dd77455c37d2e3f503d90050f818c94a37bf40f9c2eb0",
+          "bytes": 11822
+        }
+      ],
+      "supportingRegisteredPicks": [
+        {
+          "source": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_left_artery/export/vascular_left_artery.10d",
+            "sha256": "c9a2e4c109e5f003a8b3a0437a9e8f93beb28f6c757f0a8ea4e304aa535d782e",
+            "bytes": 235200
+          },
+          "descriptor": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_left_artery/export/sections/vascular_left_artery-coronal-left-renal-artery-axial-course.json",
+            "sha256": "71abebf2c25a2002ef32745e19807525af40697cd2415787fc8c68a2822fef5a",
+            "bytes": 1334
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2#renal-hilar-arteriovenous-vascular-lumen",
+          "type": "artery",
+          "side": "left",
+          "plane": [
+            0.0,
+            0.0,
+            1.0,
+            -0.0035
+          ],
+          "reportedLumenTriangles": 3398,
+          "reportedWallTriangles": 4350,
+          "physicalContours": {
+            "openVertices": 0,
+            "wallAndCavityContourCount": 2,
+            "cavities": [
+              {
+                "centroidM": [
+                  0.029380523233191548,
+                  0.021516569545291728,
+                  0.0035
+                ],
+                "areaMm2": 148.362515901
+              }
+            ],
+            "allContourAreasMm2": [
+              322.1382931346,
+              148.362515901
+            ]
+          },
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_left_artery/export/vascular_left_artery.sdfb",
+              "sha256": "a81d07eb12e396ebd42c7812303f2f1fa889b6ac15ca82122f7907ee404645fd",
+              "bytes": 218944
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_left_artery/export/vascular_left_artery.10d",
+              "sha256": "c9a2e4c109e5f003a8b3a0437a9e8f93beb28f6c757f0a8ea4e304aa535d782e",
+              "bytes": 235200
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_left_artery/export/sections/vascular_left_artery-coronal-left-renal-artery-axial-course.json",
+              "sha256": "71abebf2c25a2002ef32745e19807525af40697cd2415787fc8c68a2822fef5a",
+              "bytes": 1334
+            },
+            "planeABCD": [
+              0.0,
+              0.0,
+              1.0,
+              -0.0035
+            ],
+            "wallTriangles": 4350,
+            "rawLumenTriangles": 3398,
+            "trianglesWithAllVerticesInRealLumen": 3398,
+            "excludedBoundaryTriangles": 0,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 3398,
+                "centroidInsideRealFluid": 3398
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              148.362515901
+            ]
+          }
+        },
+        {
+          "source": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/vascular_left_vein.10d",
+            "sha256": "88236eb88013d0e600bbc6ba572a40c403fe8988ad3297beaece61d88bfc5ebc",
+            "bytes": 237504
+          },
+          "descriptor": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/sections/vascular_left_vein-coronal-left-renal-vein-axial-course.json",
+            "sha256": "7fa9297c56ac81f55e2c7a9d2522260650e62f20f4dbd9767583196bd9332d5b",
+            "bytes": 1329
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2#renal-hilar-arteriovenous-vascular-lumen",
+          "type": "vein",
+          "side": "left",
+          "plane": [
+            0.0,
+            0.0,
+            1.0,
+            -0.014
+          ],
+          "reportedLumenTriangles": 4032,
+          "reportedWallTriangles": 4304,
+          "physicalContours": {
+            "openVertices": 0,
+            "wallAndCavityContourCount": 2,
+            "cavities": [
+              {
+                "centroidM": [
+                  0.029425378201066867,
+                  0.009513367619556273,
+                  0.014
+                ],
+                "areaMm2": 210.75766941005
+              }
+            ],
+            "allContourAreasMm2": [
+              413.2565095657,
+              210.75766941005
+            ]
+          },
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/vascular_left_vein.sdfb",
+              "sha256": "267ca4974ce0463791b59459885ba2838051955f753b58c56954e2d1d43733ef",
+              "bytes": 221248
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/vascular_left_vein.10d",
+              "sha256": "88236eb88013d0e600bbc6ba572a40c403fe8988ad3297beaece61d88bfc5ebc",
+              "bytes": 237504
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/sections/vascular_left_vein-coronal-left-renal-vein-axial-course.json",
+              "sha256": "7fa9297c56ac81f55e2c7a9d2522260650e62f20f4dbd9767583196bd9332d5b",
+              "bytes": 1329
+            },
+            "planeABCD": [
+              0.0,
+              0.0,
+              1.0,
+              -0.014
+            ],
+            "wallTriangles": 4304,
+            "rawLumenTriangles": 4032,
+            "trianglesWithAllVerticesInRealLumen": 3965,
+            "excludedBoundaryTriangles": 67,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 4032,
+                "centroidInsideRealFluid": 4032
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              210.75766941005
+            ]
+          }
+        },
+        {
+          "source": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_right_artery/export/vascular_right_artery.10d",
+            "sha256": "7f29f94d9eeb25cda71b766600e744ddda41ba4e7695f797f73ae84e5bd4497b",
+            "bytes": 228288
+          },
+          "descriptor": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_right_artery/export/sections/vascular_right_artery-coronal-right-renal-artery-axial-course.json",
+            "sha256": "9d9aa8a925e948a0a549b716c9dd9361676af31cdd6db75e88ce62715232dc27",
+            "bytes": 1336
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2#renal-hilar-arteriovenous-vascular-lumen",
+          "type": "artery",
+          "side": "right",
+          "plane": [
+            0.0,
+            0.0,
+            1.0,
+            -0.00336
+          ],
+          "reportedLumenTriangles": 3304,
+          "reportedWallTriangles": 4324,
+          "physicalContours": {
+            "openVertices": 0,
+            "wallAndCavityContourCount": 2,
+            "cavities": [
+              {
+                "centroidM": [
+                  -0.031450135439968566,
+                  0.009546733466357234,
+                  0.00336
+                ],
+                "areaMm2": 134.22387161815
+              }
+            ],
+            "allContourAreasMm2": [
+              294.06491361485,
+              134.22387161815
+            ]
+          },
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_right_artery/export/vascular_right_artery.sdfb",
+              "sha256": "e4a1602ac00659d335e7eb650828a23bbda91ed7042a45c8d0be2a8b5f61b205",
+              "bytes": 212032
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_right_artery/export/vascular_right_artery.10d",
+              "sha256": "7f29f94d9eeb25cda71b766600e744ddda41ba4e7695f797f73ae84e5bd4497b",
+              "bytes": 228288
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_right_artery/export/sections/vascular_right_artery-coronal-right-renal-artery-axial-course.json",
+              "sha256": "9d9aa8a925e948a0a549b716c9dd9361676af31cdd6db75e88ce62715232dc27",
+              "bytes": 1336
+            },
+            "planeABCD": [
+              0.0,
+              0.0,
+              1.0,
+              -0.00336
+            ],
+            "wallTriangles": 4324,
+            "rawLumenTriangles": 3304,
+            "trianglesWithAllVerticesInRealLumen": 3267,
+            "excludedBoundaryTriangles": 37,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 3304,
+                "centroidInsideRealFluid": 3303
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              134.22387161815
+            ]
+          }
+        },
+        {
+          "source": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_right_vein/export/vascular_right_vein.10d",
+            "sha256": "815f1177bfe41998474aad26d84f21655b88061145185a1c8ba9b56fe177c327",
+            "bytes": 212160
+          },
+          "descriptor": {
+            "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_right_vein/export/sections/vascular_right_vein-coronal-right-renal-vein-axial-course.json",
+            "sha256": "0391b0c4d400762c8d7f842d62609f00c0964a5e75320d3306ce7d2c6d6b1e61",
+            "bytes": 1333
+          },
+          "role": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2#renal-hilar-arteriovenous-vascular-lumen",
+          "type": "vein",
+          "side": "right",
+          "plane": [
+            0.0,
+            0.0,
+            1.0,
+            -0.01344
+          ],
+          "reportedLumenTriangles": 3530,
+          "reportedWallTriangles": 4184,
+          "physicalContours": {
+            "openVertices": 0,
+            "wallAndCavityContourCount": 2,
+            "cavities": [
+              {
+                "centroidM": [
+                  -0.034419133737621635,
+                  -0.002338191934593122,
+                  0.01344
+                ],
+                "areaMm2": 150.21719539900002
+              }
+            ],
+            "allContourAreasMm2": [
+              311.73136769475,
+              150.21719539900002
+            ]
+          },
+          "boundaryComparison": {
+            "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+            "license": "CC BY-NC-ND 4.0",
+            "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+            "field": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_right_vein/export/vascular_right_vein.sdfb",
+              "sha256": "e415cf3b2e41031123be81f8593a2d00a778f5ef40c3e8d0b511c3ff59527099",
+              "bytes": 195904
+            },
+            "leaf": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_right_vein/export/vascular_right_vein.10d",
+              "sha256": "815f1177bfe41998474aad26d84f21655b88061145185a1c8ba9b56fe177c327",
+              "bytes": 212160
+            },
+            "descriptor": {
+              "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_right_vein/export/sections/vascular_right_vein-coronal-right-renal-vein-axial-course.json",
+              "sha256": "0391b0c4d400762c8d7f842d62609f00c0964a5e75320d3306ce7d2c6d6b1e61",
+              "bytes": 1333
+            },
+            "planeABCD": [
+              0.0,
+              0.0,
+              1.0,
+              -0.01344
+            ],
+            "wallTriangles": 4184,
+            "rawLumenTriangles": 3530,
+            "trianglesWithAllVerticesInRealLumen": 3518,
+            "excludedBoundaryTriangles": 12,
+            "closedNativeComponents": [
+              {
+                "nativeTriangles": 3530,
+                "centroidInsideRealFluid": 3530
+              }
+            ],
+            "offTargetComponents": 0,
+            "exactNativeAreasMm2": [
+              150.21719539900002
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "planeReviews": {
+    "coronal-bilateral-pelvicalyceal-pyramids": {
+      "member": "outputs/sections/urinary_left_croprefine-coronal-bilateral-pelvicalyceal-pyramids.json",
+      "planeABCD": [
+        0,
+        0,
+        1,
+        0.006
+      ],
+      "reason": "Exact roster plane. The full-system native tissue control retains the same coordinates. The same-frame registered renal field isolates the side-specific true urinary pick.",
+      "wholeTissueControl": {
+        "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/controls/coronal-bilateral-pelvicalyceal-pyramids.10d",
+        "sha256": "4d120f6e7d049495545530038cc45d2d850de824dbe468f9f506a88e4a18f3ed",
+        "bytes": 103552
+      }
+    },
+    "axial-renal-hilum-pelvis": {
+      "member": "outputs/sections/urinary_right_croprefine-axial-renal-hilum-pelvis.json",
+      "planeABCD": [
+        0,
+        1,
+        0,
+        -0.006
+      ],
+      "reason": "Exact roster plane. The full-system native tissue control retains the same coordinates. The same-frame registered renal field isolates the side-specific true urinary pick.",
+      "wholeTissueControl": {
+        "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/controls/axial-renal-hilum-pelvis.10d",
+        "sha256": "0801248b6a7673987123267115b84debeead20e88536ad46c60159edd7bbbd5f",
+        "bytes": 129600
+      }
+    },
+    "sagittal-kidney-calyces-ureter": {
+      "member": "outputs/sections/urinary_left_croprefine-sagittal-kidney-calyces-ureter.json",
+      "planeABCD": [
+        1,
+        0,
+        0,
+        -0.066
+      ],
+      "reason": "Exact roster plane. The full-system native tissue control retains the same coordinates. The same-frame registered renal field isolates the side-specific true urinary pick.",
+      "wholeTissueControl": {
+        "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/controls/sagittal-kidney-calyces-ureter.10d",
+        "sha256": "ef69a7a6b3fb855dd826e6d822c55c007a4524d87b864c42c084b782d239ec62",
+        "bytes": 181824
+      }
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/author.py",
+      "sha256": "a6cb5d0493ab313709c5bd27b6e477c1c67818cb57a33912196c538582799753",
+      "bytes": 9702
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/branch.py",
+      "sha256": "427119f86c1f4ec4c0e80c5a81889b2a04cedcac87c9c6f01443e3c11b450bae",
+      "bytes": 5707
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.compile.log",
+      "sha256": "f41a4cae2eeabf872a2d802d46014f08b42d850809272f5a50e5d7a39300d010",
+      "bytes": 1150
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.hmc",
+      "sha256": "1c8d9f4c1de7234d9c637f3f6016c76aaef6270ffbd0e89599a250d460b15927",
+      "bytes": 29616088
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.html",
+      "sha256": "b5ac71ed4b7ea61346eae544abaf3a6b3214483b348990602f2d4e8411c80ea7",
+      "bytes": 21687828
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.q42",
+      "sha256": "b19e8344be983c91604cd03e15b64d59604bc2cd93342c8e578101f8ed60b656",
+      "bytes": 8126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/bilateral-signed-paths.json",
+      "sha256": "727f3a86f56b9a8389ef6961146f59e445504ec3b1a45515de483e0d1caeb522",
+      "bytes": 437721
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/canonical-pack.vibe",
+      "sha256": "b57aed12748c1ba2521407bcdcb868ab5778e6f5db7ebfa70ec6099d274a5b25",
+      "bytes": 10220
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/element.compile.log",
+      "sha256": "9be0a0c870dd2b39e2e46e934bcc7ddb8751ee6221c00254bcbfafc069133ecb",
+      "bytes": 844
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/element.n3",
+      "sha256": "01db3e6e74fb98bcbf12bf07bf407f02f076a50bfff7c0e68ab155a2f9f907eb",
+      "bytes": 27698
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/element.q42",
+      "sha256": "69b87ac995d64ce99930742301d6ec601d824fd46633dc5119ca6afebc16a6db",
+      "bytes": 8126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/element.shacl.ttl",
+      "sha256": "9f9d1cbd41e9fa86a44507277aa5283a56f0902d0023554402cae8c132cb2139",
+      "bytes": 960
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/element.shex",
+      "sha256": "e0aa3ec4f26c3435cedf3ef400a36fa675f363ba5f3793ac30cae6c0d19475e9",
+      "bytes": 363
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.10d",
+      "sha256": "68cd53d88f5c9430e3b324fe02b70eb5125bf84c6f3350bf90a6233f9035849e",
+      "bytes": 511680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.q42",
+      "sha256": "b19e8344be983c91604cd03e15b64d59604bc2cd93342c8e578101f8ed60b656",
+      "bytes": 8126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.sdfb",
+      "sha256": "051c799442e1d6018ad82b52c190d9a07de37900ce85e5b0354f8f7229fa0b3a",
+      "bytes": 301888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/anatomy.10d",
+      "sha256": "a7e5678a17b9ae061c11e6f4b02977283a9b210b415175a57610e47e8176cd59",
+      "bytes": 203200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/left-capsular-envelope.10d",
+      "sha256": "71c4aaa3405368ee8699c7a78f504720b1b8a2832f3ee169f3f1c931daf8481c",
+      "bytes": 39680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/left-renal-artery-wall.10d",
+      "sha256": "6b740f0fbd46f3772b733003f244f38afdcc3bb3157e796e845077974d58f53d",
+      "bytes": 15168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/left-renal-vein-wall.10d",
+      "sha256": "4027a2140d1d90b1e6be5937b283695326e9a25b72e198909ebffe28d4316e48",
+      "bytes": 15168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/left-urinary-inner-boundary.10d",
+      "sha256": "c6023d0dce8f1255f360d801f40b4c9d9404c7bda2649b40e6f0b6e3daa250f0",
+      "bytes": 46336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/left-urinary-wall.10d",
+      "sha256": "ee5151cc3e054fe4b0b7f3653cbb0fcee65dd0c0e0e326ac8ade7c68e3b22334",
+      "bytes": 80192
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/right-capsular-envelope.10d",
+      "sha256": "e17a5bf5e6c52fe29085bbcc79ff59be481aacc7a9f5e437549dcc0e1b426b06",
+      "bytes": 39744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/right-renal-artery-wall.10d",
+      "sha256": "f3c05471295db5e1bd5dc5fecfcb37717a05ecd4e17795a9f9b876f3df9b93a0",
+      "bytes": 15232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/right-renal-vein-wall.10d",
+      "sha256": "c427587e931abd106c4f36c6f0641287f5fac7b1ba78256a890372e4b7e01094",
+      "bytes": 15168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/right-urinary-inner-boundary.10d",
+      "sha256": "04b899c17ed335bd66c96d7f58a7df696fbf7589c491a4bd90dfdb51e21a2035",
+      "bytes": 45696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/anatomy/right-urinary-wall.10d",
+      "sha256": "d4f848d6edb04a3a8107d774f16e86b7f41b8ccaa932b09bb204d2865b63c9ce",
+      "bytes": 80192
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/author.py",
+      "sha256": "a6cb5d0493ab313709c5bd27b6e477c1c67818cb57a33912196c538582799753",
+      "bytes": 9702
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/branch.py",
+      "sha256": "427119f86c1f4ec4c0e80c5a81889b2a04cedcac87c9c6f01443e3c11b450bae",
+      "bytes": 5707
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/containment.py",
+      "sha256": "55c8ca0ddc97254f6aff1a79561b8c0b8da686da308c7a0f70f55d84f853064a",
+      "bytes": 1786
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/crossings.py",
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "bytes": 5143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/distal.py",
+      "sha256": "57941f6b0326a110cb9120daa5dff140cf41633549928949e2a297478e130d49",
+      "bytes": 1929
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/hilar.py",
+      "sha256": "35a05dba49acc661c934a16c790dd4d034b5bc9bf3273d63c49dea0cea403f77",
+      "bytes": 3894
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/motion.py",
+      "sha256": "727b77d1a26948002d8221a391c37b5818d857517250c3f1a1cb801bbf2e9669",
+      "bytes": 3010
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-anatomy.vibe",
+      "sha256": "759c915ce064382f15efacda8410dc08dc1c0aa4ed117340b242110b5762a67a",
+      "bytes": 456259
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-detail.vibe",
+      "sha256": "22e904e3369954cd11e975c633f4321ca0924bf29d6f7c1bf7512645fa6f6689",
+      "bytes": 527313
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-distal-left.vibe",
+      "sha256": "521f2b8f4b229012bb28f7f100d1fcef9be36ea017fc1bf5f612c051cadbf19c",
+      "bytes": 28591
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-distal-right.vibe",
+      "sha256": "1d155ebce2941419225bdefe826764ec64503da3eb627d5b99cbdc0401b95e69",
+      "bytes": 29675
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-hilar-left-artery.vibe",
+      "sha256": "2282057cf555b27713f88ce8d8335a9888dc4f0828051d97ef266f02a334cc12",
+      "bytes": 26376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-hilar-left-vein.vibe",
+      "sha256": "c37c9f62451038eb18c18132b1c2c9859d33db9cf8aee6f533f85e7a3d7c7a66",
+      "bytes": 26303
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-hilar-right-artery.vibe",
+      "sha256": "dc60639bd53eedb7985716a5e0aa57b7af0d866104ad674f69ab949a4a6ceeae",
+      "bytes": 27321
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-hilar-right-vein.vibe",
+      "sha256": "bfe189430f5b8e4bdc185379245bf06e5c51e3517416ec7952997292e1344ca2",
+      "bytes": 27754
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-motion-distal.vibe",
+      "sha256": "6505b83dd07f9e125f25f9f266399121ab93e4740262abc9f2e5d6142287e9e6",
+      "bytes": 249570
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-motion-middle.vibe",
+      "sha256": "9d2436d1fd096cf0cfe3666a7067044412dd6e456e6dd01161f6688f9ba6f777",
+      "bytes": 249594
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-motion-proximal.vibe",
+      "sha256": "3e0f41f9c5479b8fa0d63f2cea84ffc5764ccc54c557955c6220742eeedce301",
+      "bytes": 249386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-motion-rest.vibe",
+      "sha256": "4f1169d1d587a4521f5695004d8dc6927395a3658f256a2799f817dcaf51deaf",
+      "bytes": 249071
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-primary.vibe",
+      "sha256": "af4bc3822dc1e56ebe77e0940441414fb848ed7eb2dcf32a03a3f7cc8df114d3",
+      "bytes": 456081
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-urinary-left.vibe",
+      "sha256": "9ebc2e473ccdfb23aaa639f1d4335b7d4c16544c94d18c9f5f0525447832b6fa",
+      "bytes": 153022
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native-urinary-right.vibe",
+      "sha256": "8c67e2f160fe28ece73d6790b20c0598687b5558e1015b733dcfdfebe5664d4f",
+      "bytes": 158244
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/native_pipeline.py",
+      "sha256": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772",
+      "bytes": 17051
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/physical.py",
+      "sha256": "be458c1c9f94e6c35a3a87ef5f70c400c732b25318e7b6a4618fc161eb5bd1af",
+      "bytes": 21785
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/probe_geo.py",
+      "sha256": "6082f72a9f30ec36636495523c4e81ba00f42c87e05ef397aad62776b2f09d4f",
+      "bytes": 1097
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/release.py",
+      "sha256": "4bdff36da6a35a720b485e4a0f183de91e76db953ad36dde9808cbe497f19247",
+      "bytes": 14326
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/renal.py",
+      "sha256": "c056a9e1ef48fca5d87a9b427dcc19c84963b2c8191f9a6ad733fd0a27e2c952",
+      "bytes": 5697
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/renal_cap.py",
+      "sha256": "1d802843db27ec490b39993c51a8fcabf4cc7f74bda55567ef1d4f0317fda3a5",
+      "bytes": 6018
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/renal_polar_trial.py",
+      "sha256": "ae800d8c0c7687d2c960281eb2d94682f1b1b8400e3f26105653b2b626c65a4e",
+      "bytes": 7987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/authoring/semantics.py",
+      "sha256": "3a80222c0511a2ffdb9e50a3d9087a22cc38cee2fb167ce0586d11f5361d9e34",
+      "bytes": 11063
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/controls/axial-renal-hilum-pelvis.10d",
+      "sha256": "0801248b6a7673987123267115b84debeead20e88536ad46c60159edd7bbbd5f",
+      "bytes": 129600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/controls/coronal-bilateral-pelvicalyceal-pyramids.10d",
+      "sha256": "4d120f6e7d049495545530038cc45d2d850de824dbe468f9f506a88e4a18f3ed",
+      "bytes": 103552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/controls/sagittal-kidney-calyces-ureter.10d",
+      "sha256": "ef69a7a6b3fb855dd826e6d822c55c007a4524d87b864c42c084b782d239ec62",
+      "bytes": 181824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/anatomy.10d",
+      "sha256": "771e0645da8c3dd99d2b07b256bd0ef192009fe64c7c1336b1337f9ac1d9cb69",
+      "bytes": 154688
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/layers/left-corticomedullary-interface.10d",
+      "sha256": "07043299600f61d95ddb27c1f612718621d4f83d6835326cec0a0658170edf07",
+      "bytes": 22336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/layers/left-renal-column-of-bertin-1.10d",
+      "sha256": "7d9746992f95301f64c09e021f2fa7fae152ae42864579190071b2b2b292613d",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/layers/left-renal-column-of-bertin-2.10d",
+      "sha256": "362e842b0558101fc56071e00e6fa78add5e90748b89c05eb72566bec789839c",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/layers/left-renal-column-of-bertin-3.10d",
+      "sha256": "f6499e82f9103fa7bbcb2043c3ce43705a4d60a4f53eff8aefa93a988c162b80",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/layers/left-renal-column-of-bertin-4.10d",
+      "sha256": "ffbbdf26dd1aa3d2de3d73f1f643dceeb124263cfd989c2cb152365129171ed4",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/layers/right-corticomedullary-interface.10d",
+      "sha256": "587eb030c149bf2dd3215ce50749f13720cb6e7edb49f9fa8a167e61bb99d984",
+      "bytes": 21248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/layers/right-renal-column-of-bertin-1.10d",
+      "sha256": "e32f5de784220c215858eb6dececd9df162de8d9a3376c51440843ea19320895",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/layers/right-renal-column-of-bertin-2.10d",
+      "sha256": "0cf97cf10d22c36f6913645df38315c38fb890ca508478977e0165051db71a30",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/layers/right-renal-column-of-bertin-3.10d",
+      "sha256": "da82ed1445c05f2dab9e7078b23acb5539e401b5dc92cb1dc971aaa8315845b9",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/layers/right-renal-column-of-bertin-4.10d",
+      "sha256": "301058682fa4d57e41ecf259de6cd3fe53e869586ce4962218d0fdfda60e76fb",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/left-medullary-pyramid-1.10d",
+      "sha256": "36bb81385cde903512c0399a398f1d00cbe4f80fc0f5b5ad57af7d294786b0d3",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/left-medullary-pyramid-2.10d",
+      "sha256": "4e39a7af945525265c426567c77a1a2302a06e5002cf622a54f3d3327093d30f",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/left-medullary-pyramid-3.10d",
+      "sha256": "0a6d1afb3e050c19143617b7b848af6fc80252de7b2f645fdf8403d6253a9a79",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/left-medullary-pyramid-4.10d",
+      "sha256": "5c75bc8ac92d0aa088dcead7ce3ec2d9a4f9ae2b7c8439aa3348c200da0e2789",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/left-medullary-pyramid-5.10d",
+      "sha256": "e18d3a0e36f061cc4f1b4d951a7eb4ebe3c6b3a36d772499270ce9e4c63bb5ca",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/right-medullary-pyramid-1.10d",
+      "sha256": "a30d50a57bb632a82d4e3f7a87527870e6716d962f48575507baf9f77b98a6ee",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/right-medullary-pyramid-2.10d",
+      "sha256": "a314b98460374a7debed47268fccf5c8309b9cc3751932f83a412999424f7d9c",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/right-medullary-pyramid-3.10d",
+      "sha256": "4dc2ee4a8c887ea42ac6494748644ccf6eae6b083862490dbf3b1245cf69f05c",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/right-medullary-pyramid-4.10d",
+      "sha256": "4a177fbc10929cad7fdd14e4a7c45641aa269c3635569a771244a4dd882ce739",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/detail/right-medullary-pyramid-5.10d",
+      "sha256": "ea0bc6ce2c565ea7deef866776e3f95d00da2c406d984fc9a47fd8c9d731d3da",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/distal-left/left-abdominal-ureter-window.10d",
+      "sha256": "0476d36bd82fefa4ba2deccc54a01abae87f617e6099c23f9ca05ede21062d53",
+      "bytes": 266560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/distal-left/left-abdominal-ureter-window.sdfb",
+      "sha256": "4be07803619e0fa69e1a920e787c166f34d1defbe42b10e4e67075708c76443e",
+      "bytes": 247744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/distal-right/right-abdominal-ureter-window.10d",
+      "sha256": "0542ed17fe57080da83d2cee16d5b8e80580cf77832057f1de62f43ce64c336c",
+      "bytes": 266560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/distal-right/right-abdominal-ureter-window.sdfb",
+      "sha256": "c114b1d74ed34773f0820f8320ac27abbba90ee2588329e1db2a09376261f4f8",
+      "bytes": 247744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/element.n3",
+      "sha256": "01db3e6e74fb98bcbf12bf07bf407f02f076a50bfff7c0e68ab155a2f9f907eb",
+      "bytes": 27698
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/element.q42",
+      "sha256": "69b87ac995d64ce99930742301d6ec601d824fd46633dc5119ca6afebc16a6db",
+      "bytes": 8126
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/element.shacl.ttl",
+      "sha256": "9f9d1cbd41e9fa86a44507277aa5283a56f0902d0023554402cae8c132cb2139",
+      "bytes": 960
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/element.shex",
+      "sha256": "e0aa3ec4f26c3435cedf3ef400a36fa675f363ba5f3793ac30cae6c0d19475e9",
+      "bytes": 363
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/evidence/bilateral-signed-paths.json",
+      "sha256": "727f3a86f56b9a8389ef6961146f59e445504ec3b1a45515de483e0d1caeb522",
+      "bytes": 437721
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/evidence/distal-urinary-field-proof.json",
+      "sha256": "3f7ae3d0e3b819e72da1af5f54020f2fc686ea9b6250efce6803fa0a2bb7ab71",
+      "bytes": 3871
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/evidence/hilar-vessel-registration.json",
+      "sha256": "b214cb4b3b09418a7aebe02d20128d81da13f332945c10c05744ca19b8e53e24",
+      "bytes": 40442
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/evidence/native-geometry-proof.json",
+      "sha256": "5d6e9a0fe30260bb6e4dd77455c37d2e3f503d90050f818c94a37bf40f9c2eb0",
+      "bytes": 11822
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/evidence/native-peristaltic-motion.json",
+      "sha256": "6f4f8b087d2f4ff302e76c5c37d95e0afccb2e0f3131cce070158fb68dd781db",
+      "bytes": 4850
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/evidence/registered-three-plane-cuts.json",
+      "sha256": "ad9087b14aef2d6e77034f3352e4ce50100fcc5a3b551bccd83efc4f0e1c3d62",
+      "bytes": 35885
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/evidence/solid-renal-detail-proof.json",
+      "sha256": "e5e4696f1b3fd35e7abe561e171d5d40ca9d6eab6de15a3b1196e48a85b59001",
+      "bytes": 22925
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/evidence/whole-primary-native-signs.json",
+      "sha256": "881391c31df443f84a96201e72d47fa33f5828ee1d31487f45616655ee661597",
+      "bytes": 2769
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/hilar-left-artery/vascular_left_artery.10d",
+      "sha256": "c9a2e4c109e5f003a8b3a0437a9e8f93beb28f6c757f0a8ea4e304aa535d782e",
+      "bytes": 235200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/hilar-left-artery/vascular_left_artery.sdfb",
+      "sha256": "a81d07eb12e396ebd42c7812303f2f1fa889b6ac15ca82122f7907ee404645fd",
+      "bytes": 218944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/hilar-left-vein/vascular_left_vein.10d",
+      "sha256": "88236eb88013d0e600bbc6ba572a40c403fe8988ad3297beaece61d88bfc5ebc",
+      "bytes": 237504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/hilar-left-vein/vascular_left_vein.sdfb",
+      "sha256": "267ca4974ce0463791b59459885ba2838051955f753b58c56954e2d1d43733ef",
+      "bytes": 221248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/hilar-right-artery/vascular_right_artery.10d",
+      "sha256": "7f29f94d9eeb25cda71b766600e744ddda41ba4e7695f797f73ae84e5bd4497b",
+      "bytes": 228288
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/hilar-right-artery/vascular_right_artery.sdfb",
+      "sha256": "e4a1602ac00659d335e7eb650828a23bbda91ed7042a45c8d0be2a8b5f61b205",
+      "bytes": 212032
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/hilar-right-vein/vascular_right_vein.10d",
+      "sha256": "815f1177bfe41998474aad26d84f21655b88061145185a1c8ba9b56fe177c327",
+      "bytes": 212160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/hilar-right-vein/vascular_right_vein.sdfb",
+      "sha256": "e415cf3b2e41031123be81f8593a2d00a778f5ef40c3e8d0b511c3ff59527099",
+      "bytes": 195904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/history/unscored-native-probes/urinary_right_croprefine-coronal-bilateral-pelvicalyceal-pyramids.json",
+      "sha256": "173cf0264f37618b1c1cc19647c76a6f2e759b2e91597293c664121cd4044b74",
+      "bytes": 1353
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/history/unscored-native-probes/urinary_right_croprefine-sagittal-kidney-calyces-ureter.json",
+      "sha256": "0bf17ec0f6261fb74bb02bcb3e921efad89b03995c3e1b13b4049eba10b2e2aa",
+      "bytes": 679
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/manifest.q42.yaml",
+      "sha256": "6cb3373c9135399cc8b25a10a83f64a5a357987c4cbbe3670f2f4272f3c76984",
+      "bytes": 1485
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/motion/distal/left-ureter-distal.10d",
+      "sha256": "0386e932ecdaca7e64e3958c9ee8ce241aabf4b123ab4f5bfdded4c9099ac33f",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/motion/distal/right-ureter-distal.10d",
+      "sha256": "bfbdcc7b0ce2c51ce17b28b1a5f9ae5620f2f4cc944beaa7018d4a1c72d2b42e",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/motion/middle/left-ureter-middle.10d",
+      "sha256": "87ce9ccc7587f4c5155ddd5482db8bc240243efe5b13bd59a0838edd91e141f9",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/motion/middle/right-ureter-middle.10d",
+      "sha256": "2532d7485b93585ed7a44c722461d33681ff247e78cf65ed952af44fea716f5c",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/motion/proximal/left-ureter-proximal.10d",
+      "sha256": "6b619a428e104708a02a7c2c8500f961731452eb5760cf4565ff88268f44d5ed",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/motion/proximal/right-ureter-proximal.10d",
+      "sha256": "2941f655c169473ff373cae5f4347adeaa0bb2277f4958f0881c0e2489004677",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/motion/rest/left-ureter-rest.10d",
+      "sha256": "7a852f5eaddad5cb26a5d555fc412e36f7f8d8ab5a89ed7295465bac79222d9a",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/motion/rest/right-ureter-rest.10d",
+      "sha256": "cdd6850bfc7bd8db98141c2d6fe351fb36a4a2409831a4a7b6054c4872e1cf82",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/native-vault-readback.json",
+      "sha256": "c85948eb65c8c2398603b50e0b2ed3dd7b815f30f63835217b2fa98a3b1e0ea7",
+      "bytes": 33744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/rights/authorship.n3",
+      "sha256": "c96763381a8647d073cc90e3cdf4056274fdc20ecc841c4f0e62fcd67ae92e15",
+      "bytes": 759
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/sections/axial-left-abdominal-ureter-y97mm.json",
+      "sha256": "dff44eb87ed196e2596fa5011fff830eb1f79f566628a154b16703ecb56cc6ff",
+      "bytes": 1333
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/sections/axial-right-abdominal-ureter-y97mm.json",
+      "sha256": "bf7b93b5791e7ab269b6cd9dc15e6246b2e7a283e631ded51cf4a292cb134fe9",
+      "bytes": 1335
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/sections/urinary_left_croprefine-axial-renal-hilum-pelvis.json",
+      "sha256": "e408cf7652a4d50399f7488c8ae36d15384a7417e029202bb8fe2c79d7e7fce3",
+      "bytes": 1351
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/sections/urinary_left_croprefine-coronal-bilateral-pelvicalyceal-pyramids.json",
+      "sha256": "c136199d3ac42914ff80fc11386dddd6b23d48596a5d1ed0723b3abfdefee6a1",
+      "bytes": 1351
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/sections/urinary_left_croprefine-sagittal-kidney-calyces-ureter.json",
+      "sha256": "6d8e59c5fe26db59acb500d0d484ba8fb5eb4867393d2135e5b7f51b5b50e7e1",
+      "bytes": 1352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/sections/urinary_right_croprefine-axial-renal-hilum-pelvis.json",
+      "sha256": "7bcac5ab244ef670ed321ac6227f9f7f7fc44140a1f7f450e04be885fe15961e",
+      "bytes": 1354
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/sections/vascular_left_artery-coronal-left-renal-artery-axial-course.json",
+      "sha256": "71abebf2c25a2002ef32745e19807525af40697cd2415787fc8c68a2822fef5a",
+      "bytes": 1334
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/sections/vascular_left_vein-coronal-left-renal-vein-axial-course.json",
+      "sha256": "7fa9297c56ac81f55e2c7a9d2522260650e62f20f4dbd9767583196bd9332d5b",
+      "bytes": 1329
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/sections/vascular_right_artery-coronal-right-renal-artery-axial-course.json",
+      "sha256": "9d9aa8a925e948a0a549b716c9dd9361676af31cdd6db75e88ce62715232dc27",
+      "bytes": 1336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/sections/vascular_right_vein-coronal-right-renal-vein-axial-course.json",
+      "sha256": "0391b0c4d400762c8d7f842d62609f00c0964a5e75320d3306ce7d2c6d6b1e61",
+      "bytes": 1333
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/source-register.json",
+      "sha256": "dd093642beda1d64ae7eccce4e667cf6854e7dbf635a6ee6ac54bee2a32edc86",
+      "bytes": 3291
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/spatial-rules.n3",
+      "sha256": "1d90ba0d79e18658aa417e888a3d7ff63985e0a1922deebb5604c69e6d768f42",
+      "bytes": 429
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/species.md",
+      "sha256": "279a3574f2d660667b4aed3ad86f15dbadf029da9915c6e98568003683454275",
+      "bytes": 1056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/urinary-left/urinary_left_croprefine.10d",
+      "sha256": "964b8b51ba4f9ab87161048436f0c17a9755057c4b1ddc38ed22b0bd922820bb",
+      "bytes": 1223360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/urinary-left/urinary_left_croprefine.sdfb",
+      "sha256": "6b5947e655807cbf004a50c34c3fd16b15a16e3b422419ce6337047bbd22da48",
+      "bytes": 1153216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/urinary-right/urinary_right_croprefine.10d",
+      "sha256": "d4b4c7e0ed29773a6e8047e4c8c993ee36c400c3379e6bf2d2ff0f39d8067ab6",
+      "bytes": 1230272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/urinary-right/urinary_right_croprefine.sdfb",
+      "sha256": "e476b4ed16f5066b65576db15cf2878b4212abea2fa3172611777302b99d8cab",
+      "bytes": 1160128
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/export/whole/primary-unrigged.10d",
+      "sha256": "589f8bfb3d0c414e7c537393405d4911c94d5b7e5f86e06560c7c4de5e9818cd",
+      "bytes": 506240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/manifest.q42.yaml",
+      "sha256": "6cb3373c9135399cc8b25a10a83f64a5a357987c4cbbe3670f2f4272f3c76984",
+      "bytes": 1485
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/native-geometry-proof.json",
+      "sha256": "5d6e9a0fe30260bb6e4dd77455c37d2e3f503d90050f818c94a37bf40f9c2eb0",
+      "bytes": 11822
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/native-model-validation.json",
+      "sha256": "dbc7623dfd2170878c79e1057a46f8573337bf78bfeee3937f93e130c1850d1e",
+      "bytes": 3812
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/native-vault-readback.json",
+      "sha256": "c85948eb65c8c2398603b50e0b2ed3dd7b815f30f63835217b2fa98a3b1e0ea7",
+      "bytes": 33744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/native-verify.json",
+      "sha256": "db0152ceb1ef4d19f1575268830a5ae843ab74023aa4325dde8c1cf4b40f3990",
+      "bytes": 14699
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/pack.log",
+      "sha256": "01d1e1931c81e34aaaddb35b45eda90233aed88500b6259d5db7a7d1c3554631",
+      "bytes": 654
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/parameter-ledger.json",
+      "sha256": "0cc53f1d01cfe8a091cb38cbce3e77a5a2dd99694a157579dea3ea0a853d042a",
+      "bytes": 2311
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/preview/front-view-assumed.png",
+      "sha256": "d8feaa50703be06360b4f42530ef33e5cb747622773b749a1159d696fb96aa3e",
+      "bytes": 314697
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/preview/index.html",
+      "sha256": "32154e884638b9193ab14ddd787d78199edeb2996c6b6ad54514d48f1af39a6a",
+      "bytes": 1127647
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/preview/review-receipt.json",
+      "sha256": "1dab9bbda7fd1b9ce3c2953806e95bcb01ca6c6a26c035bf7aa4c62a5d47a37d",
+      "bytes": 4052
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/preview/side-view-assumed.png",
+      "sha256": "2ae58cea93033584640ef127c64edafded90f52a26653f58a0d331b98c702c5e",
+      "bytes": 181484
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/preview/three-quarter-view-assumed.png",
+      "sha256": "e88778d0100294f7276481e073a296d2b226a6d70e85549cbea057f09203e165",
+      "bytes": 332160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/preview.log",
+      "sha256": "a2e81871959231f83f5b08a63894caa35f57e21a4dd28c210ba45b5cf51d0803",
+      "bytes": 130
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/registered-three-plane-cuts.json",
+      "sha256": "ad9087b14aef2d6e77034f3352e4ce50100fcc5a3b551bccd83efc4f0e1c3d62",
+      "bytes": 35885
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/rights/authorship.n3",
+      "sha256": "c96763381a8647d073cc90e3cdf4056274fdc20ecc841c4f0e62fcd67ae92e15",
+      "bytes": 759
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/source-register.json",
+      "sha256": "dd093642beda1d64ae7eccce4e667cf6854e7dbf635a6ee6ac54bee2a32edc86",
+      "bytes": 3291
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/spatial-rules.n3",
+      "sha256": "1d90ba0d79e18658aa417e888a3d7ff63985e0a1922deebb5604c69e6d768f42",
+      "bytes": 429
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/species.md",
+      "sha256": "279a3574f2d660667b4aed3ad86f15dbadf029da9915c6e98568003683454275",
+      "bytes": 1056
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/strict/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.hmc",
+      "sha256": "1c8d9f4c1de7234d9c637f3f6016c76aaef6270ffbd0e89599a250d460b15927",
+      "bytes": 29616088
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/strict-members.json",
+      "sha256": "768c3866585a472a44f0cf5ab29cff99c01f37830c5edac7953f390e6fb00543",
+      "bytes": 21364
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/strict.log",
+      "sha256": "c94ae29af6156c60be5c063d823d99ea1b8050d9e4e3489ca3f04a425c576836",
+      "bytes": 455
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/target-review-inputs.json",
+      "sha256": "26ecdec0a297833ae5e9a43daebe6c7a752f9e39a25f1c2e492e9be459882be1",
+      "bytes": 38410
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/canonical-k/whole-primary-native-signs.json",
+      "sha256": "881391c31df443f84a96201e72d47fa33f5828ee1d31487f45616655ee661597",
+      "bytes": 2769
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/containment.py",
+      "sha256": "55c8ca0ddc97254f6aff1a79561b8c0b8da686da308c7a0f70f55d84f853064a",
+      "bytes": 1786
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/crossings.py",
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "bytes": 5143
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/distal-urinary-field-proof.json",
+      "sha256": "3f7ae3d0e3b819e72da1af5f54020f2fc686ea9b6250efce6803fa0a2bb7ab71",
+      "bytes": 3871
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/distal.py",
+      "sha256": "57941f6b0326a110cb9120daa5dff140cf41633549928949e2a297478e130d49",
+      "bytes": 1929
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/hilar.py",
+      "sha256": "35a05dba49acc661c934a16c790dd4d034b5bc9bf3273d63c49dea0cea403f77",
+      "bytes": 3894
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/distal/export/left-ureter-distal.10d",
+      "sha256": "0386e932ecdaca7e64e3958c9ee8ce241aabf4b123ab4f5bfdded4c9099ac33f",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/distal/export/right-ureter-distal.10d",
+      "sha256": "bfbdcc7b0ce2c51ce17b28b1a5f9ae5620f2f4cc944beaa7018d4a1c72d2b42e",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/distal/source.vibe",
+      "sha256": "6505b83dd07f9e125f25f9f266399121ab93e4740262abc9f2e5d6142287e9e6",
+      "bytes": 249570
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/middle/export/left-ureter-middle.10d",
+      "sha256": "87ce9ccc7587f4c5155ddd5482db8bc240243efe5b13bd59a0838edd91e141f9",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/middle/export/right-ureter-middle.10d",
+      "sha256": "2532d7485b93585ed7a44c722461d33681ff247e78cf65ed952af44fea716f5c",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/middle/source.vibe",
+      "sha256": "9d2436d1fd096cf0cfe3666a7067044412dd6e456e6dd01161f6688f9ba6f777",
+      "bytes": 249594
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/proximal/export/left-ureter-proximal.10d",
+      "sha256": "6b619a428e104708a02a7c2c8500f961731452eb5760cf4565ff88268f44d5ed",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/proximal/export/right-ureter-proximal.10d",
+      "sha256": "2941f655c169473ff373cae5f4347adeaa0bb2277f4958f0881c0e2489004677",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/proximal/source.vibe",
+      "sha256": "3e0f41f9c5479b8fa0d63f2cea84ffc5764ccc54c557955c6220742eeedce301",
+      "bytes": 249386
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/rest/export/left-ureter-rest.10d",
+      "sha256": "7a852f5eaddad5cb26a5d555fc412e36f7f8d8ab5a89ed7295465bac79222d9a",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/rest/export/right-ureter-rest.10d",
+      "sha256": "cdd6850bfc7bd8db98141c2d6fe351fb36a4a2409831a4a7b6054c4872e1cf82",
+      "bytes": 68800
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-native/rest/source.vibe",
+      "sha256": "4f1169d1d587a4521f5695004d8dc6927395a3658f256a2799f817dcaf51deaf",
+      "bytes": 249071
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion-proof.json",
+      "sha256": "6f4f8b087d2f4ff302e76c5c37d95e0afccb2e0f3131cce070158fb68dd781db",
+      "bytes": 4850
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/motion.py",
+      "sha256": "727b77d1a26948002d8221a391c37b5818d857517250c3f1a1cb801bbf2e9669",
+      "bytes": 3010
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/sections/urinary_left_croprefine-axial-renal-hilum-pelvis.json",
+      "sha256": "e408cf7652a4d50399f7488c8ae36d15384a7417e029202bb8fe2c79d7e7fce3",
+      "bytes": 1351
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/sections/urinary_left_croprefine-coronal-bilateral-pelvicalyceal-pyramids.json",
+      "sha256": "c136199d3ac42914ff80fc11386dddd6b23d48596a5d1ed0723b3abfdefee6a1",
+      "bytes": 1351
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/sections/urinary_left_croprefine-sagittal-kidney-calyces-ureter.json",
+      "sha256": "6d8e59c5fe26db59acb500d0d484ba8fb5eb4867393d2135e5b7f51b5b50e7e1",
+      "bytes": 1352
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.10d",
+      "sha256": "964b8b51ba4f9ab87161048436f0c17a9755057c4b1ddc38ed22b0bd922820bb",
+      "bytes": 1223360
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/export/urinary_left_croprefine.sdfb",
+      "sha256": "6b5947e655807cbf004a50c34c3fd16b15a16e3b422419ce6337047bbd22da48",
+      "bytes": 1153216
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_left_croprefine/source.vibe",
+      "sha256": "9ebc2e473ccdfb23aaa639f1d4335b7d4c16544c94d18c9f5f0525447832b6fa",
+      "bytes": 153022
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/export/sections/urinary_right_croprefine-axial-renal-hilum-pelvis.json",
+      "sha256": "7bcac5ab244ef670ed321ac6227f9f7f7fc44140a1f7f450e04be885fe15961e",
+      "bytes": 1354
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/export/sections/urinary_right_croprefine-coronal-bilateral-pelvicalyceal-pyramids.json",
+      "sha256": "173cf0264f37618b1c1cc19647c76a6f2e759b2e91597293c664121cd4044b74",
+      "bytes": 1353
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/export/sections/urinary_right_croprefine-sagittal-kidney-calyces-ureter.json",
+      "sha256": "0bf17ec0f6261fb74bb02bcb3e921efad89b03995c3e1b13b4049eba10b2e2aa",
+      "bytes": 679
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/export/urinary_right_croprefine.10d",
+      "sha256": "d4b4c7e0ed29773a6e8047e4c8c993ee36c400c3379e6bf2d2ff0f39d8067ab6",
+      "bytes": 1230272
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/export/urinary_right_croprefine.sdfb",
+      "sha256": "e476b4ed16f5066b65576db15cf2878b4212abea2fa3172611777302b99d8cab",
+      "bytes": 1160128
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-cropped/urinary_right_croprefine/source.vibe",
+      "sha256": "8c67e2f160fe28ece73d6790b20c0598687b5558e1015b733dcfdfebe5664d4f",
+      "bytes": 158244
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/anatomy.10d",
+      "sha256": "771e0645da8c3dd99d2b07b256bd0ef192009fe64c7c1336b1337f9ac1d9cb69",
+      "bytes": 154688
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/layers/left-corticomedullary-interface.10d",
+      "sha256": "07043299600f61d95ddb27c1f612718621d4f83d6835326cec0a0658170edf07",
+      "bytes": 22336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/layers/left-renal-column-of-bertin-1.10d",
+      "sha256": "7d9746992f95301f64c09e021f2fa7fae152ae42864579190071b2b2b292613d",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/layers/left-renal-column-of-bertin-2.10d",
+      "sha256": "362e842b0558101fc56071e00e6fa78add5e90748b89c05eb72566bec789839c",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/layers/left-renal-column-of-bertin-3.10d",
+      "sha256": "f6499e82f9103fa7bbcb2043c3ce43705a4d60a4f53eff8aefa93a988c162b80",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/layers/left-renal-column-of-bertin-4.10d",
+      "sha256": "ffbbdf26dd1aa3d2de3d73f1f643dceeb124263cfd989c2cb152365129171ed4",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/layers/right-corticomedullary-interface.10d",
+      "sha256": "587eb030c149bf2dd3215ce50749f13720cb6e7edb49f9fa8a167e61bb99d984",
+      "bytes": 21248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/layers/right-renal-column-of-bertin-1.10d",
+      "sha256": "e32f5de784220c215858eb6dececd9df162de8d9a3376c51440843ea19320895",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/layers/right-renal-column-of-bertin-2.10d",
+      "sha256": "0cf97cf10d22c36f6913645df38315c38fb890ca508478977e0165051db71a30",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/layers/right-renal-column-of-bertin-3.10d",
+      "sha256": "da82ed1445c05f2dab9e7078b23acb5539e401b5dc92cb1dc971aaa8315845b9",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/layers/right-renal-column-of-bertin-4.10d",
+      "sha256": "301058682fa4d57e41ecf259de6cd3fe53e869586ce4962218d0fdfda60e76fb",
+      "bytes": 5248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/left-medullary-pyramid-1.10d",
+      "sha256": "36bb81385cde903512c0399a398f1d00cbe4f80fc0f5b5ad57af7d294786b0d3",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/left-medullary-pyramid-2.10d",
+      "sha256": "4e39a7af945525265c426567c77a1a2302a06e5002cf622a54f3d3327093d30f",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/left-medullary-pyramid-3.10d",
+      "sha256": "0a6d1afb3e050c19143617b7b848af6fc80252de7b2f645fdf8403d6253a9a79",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/left-medullary-pyramid-4.10d",
+      "sha256": "5c75bc8ac92d0aa088dcead7ce3ec2d9a4f9ae2b7c8439aa3348c200da0e2789",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/left-medullary-pyramid-5.10d",
+      "sha256": "e18d3a0e36f061cc4f1b4d951a7eb4ebe3c6b3a36d772499270ce9e4c63bb5ca",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/right-medullary-pyramid-1.10d",
+      "sha256": "a30d50a57bb632a82d4e3f7a87527870e6716d962f48575507baf9f77b98a6ee",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/right-medullary-pyramid-2.10d",
+      "sha256": "a314b98460374a7debed47268fccf5c8309b9cc3751932f83a412999424f7d9c",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/right-medullary-pyramid-3.10d",
+      "sha256": "4dc2ee4a8c887ea42ac6494748644ccf6eae6b083862490dbf3b1245cf69f05c",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/right-medullary-pyramid-4.10d",
+      "sha256": "4a177fbc10929cad7fdd14e4a7c45641aa269c3635569a771244a4dd882ce739",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/export/right-medullary-pyramid-5.10d",
+      "sha256": "ea0bc6ce2c565ea7deef866776e3f95d00da2c406d984fc9a47fd8c9d731d3da",
+      "bytes": 6592
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-detail-solid/detail/source.vibe",
+      "sha256": "22e904e3369954cd11e975c633f4321ca0924bf29d6f7c1bf7512645fa6f6689",
+      "bytes": 527313
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-distal/left/export/left-abdominal-ureter-window.10d",
+      "sha256": "0476d36bd82fefa4ba2deccc54a01abae87f617e6099c23f9ca05ede21062d53",
+      "bytes": 266560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-distal/left/export/left-abdominal-ureter-window.sdfb",
+      "sha256": "4be07803619e0fa69e1a920e787c166f34d1defbe42b10e4e67075708c76443e",
+      "bytes": 247744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-distal/left/export/sections/axial-left-abdominal-ureter-y97mm.json",
+      "sha256": "dff44eb87ed196e2596fa5011fff830eb1f79f566628a154b16703ecb56cc6ff",
+      "bytes": 1333
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-distal/left/source.vibe",
+      "sha256": "521f2b8f4b229012bb28f7f100d1fcef9be36ea017fc1bf5f612c051cadbf19c",
+      "bytes": 28591
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-distal/right/export/right-abdominal-ureter-window.10d",
+      "sha256": "0542ed17fe57080da83d2cee16d5b8e80580cf77832057f1de62f43ce64c336c",
+      "bytes": 266560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-distal/right/export/right-abdominal-ureter-window.sdfb",
+      "sha256": "c114b1d74ed34773f0820f8320ac27abbba90ee2588329e1db2a09376261f4f8",
+      "bytes": 247744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-distal/right/export/sections/axial-right-abdominal-ureter-y97mm.json",
+      "sha256": "bf7b93b5791e7ab269b6cd9dc15e6246b2e7a283e631ded51cf4a292cb134fe9",
+      "bytes": 1335
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-i-distal/right/source.vibe",
+      "sha256": "1d155ebce2941419225bdefe826764ec64503da3eb627d5b99cbdc0401b95e69",
+      "bytes": 29675
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/sections/vascular_left_vein-coronal-left-renal-vein-axial-course.json",
+      "sha256": "7fa9297c56ac81f55e2c7a9d2522260650e62f20f4dbd9767583196bd9332d5b",
+      "bytes": 1329
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/vascular_left_vein.10d",
+      "sha256": "88236eb88013d0e600bbc6ba572a40c403fe8988ad3297beaece61d88bfc5ebc",
+      "bytes": 237504
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/export/vascular_left_vein.sdfb",
+      "sha256": "267ca4974ce0463791b59459885ba2838051955f753b58c56954e2d1d43733ef",
+      "bytes": 221248
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_left_vein/source.vibe",
+      "sha256": "c37c9f62451038eb18c18132b1c2c9859d33db9cf8aee6f533f85e7a3d7c7a66",
+      "bytes": 26303
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_right_vein/export/sections/vascular_right_vein-coronal-right-renal-vein-axial-course.json",
+      "sha256": "0391b0c4d400762c8d7f842d62609f00c0964a5e75320d3306ce7d2c6d6b1e61",
+      "bytes": 1333
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_right_vein/export/vascular_right_vein.10d",
+      "sha256": "815f1177bfe41998474aad26d84f21655b88061145185a1c8ba9b56fe177c327",
+      "bytes": 212160
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_right_vein/export/vascular_right_vein.sdfb",
+      "sha256": "e415cf3b2e41031123be81f8593a2d00a778f5ef40c3e8d0b511c3ff59527099",
+      "bytes": 195904
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-j-hilum/vascular_right_vein/source.vibe",
+      "sha256": "bfe189430f5b8e4bdc185379245bf06e5c51e3517416ec7952997292e1344ca2",
+      "bytes": 27754
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/anatomy.10d",
+      "sha256": "a7e5678a17b9ae061c11e6f4b02977283a9b210b415175a57610e47e8176cd59",
+      "bytes": 203200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/controls/axial-renal-hilum-pelvis.10d",
+      "sha256": "0801248b6a7673987123267115b84debeead20e88536ad46c60159edd7bbbd5f",
+      "bytes": 129600
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/controls/coronal-bilateral-pelvicalyceal-pyramids.10d",
+      "sha256": "4d120f6e7d049495545530038cc45d2d850de824dbe468f9f506a88e4a18f3ed",
+      "bytes": 103552
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/controls/sagittal-kidney-calyces-ureter.10d",
+      "sha256": "ef69a7a6b3fb855dd826e6d822c55c007a4524d87b864c42c084b782d239ec62",
+      "bytes": 181824
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/left-capsular-envelope.10d",
+      "sha256": "71c4aaa3405368ee8699c7a78f504720b1b8a2832f3ee169f3f1c931daf8481c",
+      "bytes": 39680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/left-renal-artery-wall.10d",
+      "sha256": "6b740f0fbd46f3772b733003f244f38afdcc3bb3157e796e845077974d58f53d",
+      "bytes": 15168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/left-renal-vein-wall.10d",
+      "sha256": "4027a2140d1d90b1e6be5937b283695326e9a25b72e198909ebffe28d4316e48",
+      "bytes": 15168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/left-urinary-inner-boundary.10d",
+      "sha256": "c6023d0dce8f1255f360d801f40b4c9d9404c7bda2649b40e6f0b6e3daa250f0",
+      "bytes": 46336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/left-urinary-wall.10d",
+      "sha256": "ee5151cc3e054fe4b0b7f3653cbb0fcee65dd0c0e0e326ac8ade7c68e3b22334",
+      "bytes": 80192
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/right-capsular-envelope.10d",
+      "sha256": "e17a5bf5e6c52fe29085bbcc79ff59be481aacc7a9f5e437549dcc0e1b426b06",
+      "bytes": 39744
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/right-renal-artery-wall.10d",
+      "sha256": "f3c05471295db5e1bd5dc5fecfcb37717a05ecd4e17795a9f9b876f3df9b93a0",
+      "bytes": 15232
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/right-renal-vein-wall.10d",
+      "sha256": "c427587e931abd106c4f36c6f0641287f5fac7b1ba78256a890372e4b7e01094",
+      "bytes": 15168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/right-urinary-inner-boundary.10d",
+      "sha256": "04b899c17ed335bd66c96d7f58a7df696fbf7589c491a4bd90dfdb51e21a2035",
+      "bytes": 45696
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/export/right-urinary-wall.10d",
+      "sha256": "d4f848d6edb04a3a8107d774f16e86b7f41b8ccaa932b09bb204d2865b63c9ce",
+      "bytes": 80192
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/geometry/source.vibe",
+      "sha256": "759c915ce064382f15efacda8410dc08dc1c0aa4ed117340b242110b5762a67a",
+      "bytes": 456259
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/hilar-registration-probe.json",
+      "sha256": "b214cb4b3b09418a7aebe02d20128d81da13f332945c10c05744ca19b8e53e24",
+      "bytes": 40442
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/primary/export/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.10d",
+      "sha256": "68cd53d88f5c9430e3b324fe02b70eb5125bf84c6f3350bf90a6233f9035849e",
+      "bytes": 511680
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/primary/export/adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2.sdfb",
+      "sha256": "051c799442e1d6018ad82b52c190d9a07de37900ce85e5b0354f8f7229fa0b3a",
+      "bytes": 301888
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/primary/export/whole/primary-unrigged.10d",
+      "sha256": "589f8bfb3d0c414e7c537393405d4911c94d5b7e5f86e06560c7c4de5e9818cd",
+      "bytes": 506240
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/primary/source.vibe",
+      "sha256": "af4bc3822dc1e56ebe77e0940441414fb848ed7eb2dcf32a03a3f7cc8df114d3",
+      "bytes": 456081
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_left_artery/export/sections/vascular_left_artery-coronal-left-renal-artery-axial-course.json",
+      "sha256": "71abebf2c25a2002ef32745e19807525af40697cd2415787fc8c68a2822fef5a",
+      "bytes": 1334
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_left_artery/export/vascular_left_artery.10d",
+      "sha256": "c9a2e4c109e5f003a8b3a0437a9e8f93beb28f6c757f0a8ea4e304aa535d782e",
+      "bytes": 235200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_left_artery/export/vascular_left_artery.sdfb",
+      "sha256": "a81d07eb12e396ebd42c7812303f2f1fa889b6ac15ca82122f7907ee404645fd",
+      "bytes": 218944
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_left_artery/source.vibe",
+      "sha256": "2282057cf555b27713f88ce8d8335a9888dc4f0828051d97ef266f02a334cc12",
+      "bytes": 26376
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_right_artery/export/sections/vascular_right_artery-coronal-right-renal-artery-axial-course.json",
+      "sha256": "9d9aa8a925e948a0a549b716c9dd9361676af31cdd6db75e88ce62715232dc27",
+      "bytes": 1336
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_right_artery/export/vascular_right_artery.10d",
+      "sha256": "7f29f94d9eeb25cda71b766600e744ddda41ba4e7695f797f73ae84e5bd4497b",
+      "bytes": 228288
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_right_artery/export/vascular_right_artery.sdfb",
+      "sha256": "e4a1602ac00659d335e7eb650828a23bbda91ed7042a45c8d0be2a8b5f61b205",
+      "bytes": 212032
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native-k-hilum/vascular_right_artery/source.vibe",
+      "sha256": "dc60639bd53eedb7985716a5e0aa57b7af0d866104ad674f69ab949a4a6ceeae",
+      "bytes": 27321
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/native_pipeline.py",
+      "sha256": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772",
+      "bytes": 17051
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/physical.py",
+      "sha256": "be458c1c9f94e6c35a3a87ef5f70c400c732b25318e7b6a4618fc161eb5bd1af",
+      "bytes": 21785
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/probe_geo.py",
+      "sha256": "6082f72a9f30ec36636495523c4e81ba00f42c87e05ef397aad62776b2f09d4f",
+      "bytes": 1097
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/release.py",
+      "sha256": "4bdff36da6a35a720b485e4a0f183de91e76db953ad36dde9808cbe497f19247",
+      "bytes": 14326
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/renal.py",
+      "sha256": "c056a9e1ef48fca5d87a9b427dcc19c84963b2c8191f9a6ad733fd0a27e2c952",
+      "bytes": 5697
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/renal_cap.py",
+      "sha256": "1d802843db27ec490b39993c51a8fcabf4cc7f74bda55567ef1d4f0317fda3a5",
+      "bytes": 6018
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/renal_polar_trial.py",
+      "sha256": "ae800d8c0c7687d2c960281eb2d94682f1b1b8400e3f26105653b2b626c65a4e",
+      "bytes": 7987
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/selection.json",
+      "sha256": "6d873b281248d2f3820c2c878762588b8a53d2049771219ff00291f5e814e62a",
+      "bytes": 7953
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/semantics.py",
+      "sha256": "3a80222c0511a2ffdb9e50a3d9087a22cc38cee2fb167ce0586d11f5361d9e34",
+      "bytes": 11063
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave74/uro-bilateral-kidneys-calyces-r2/solid-renal-detail-proof.json",
+      "sha256": "e5e4696f1b3fd35e7abe561e171d5d40ca9d6eab6de15a3b1196e48a85b59001",
+      "bytes": 22925
+    }
+  ]
+}

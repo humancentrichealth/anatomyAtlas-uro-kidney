@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "bilateral_kidneys",
+  "tissue_profile": "renal_cortex_medulla_hemoglobin",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.6219,
+      0.3855,
+      0.3219
+    ],
+    "p10_srgb": [
+      0.3804,
+      0.1569,
+      0.1216
+    ],
+    "p90_srgb": [
+      0.8431,
+      0.7294,
+      0.6157
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.4425,
+    "deoxyhemoglobin_fraction": 0.0913,
+    "bilirubin_biliverdin_fraction": 0.0,
+    "hydroxyapatite_mineral_fraction": 0.0338,
+    "melanin_lipofuscin_fraction": 0.1323,
+    "water_collagen_scattering_fraction": 0.4711
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}

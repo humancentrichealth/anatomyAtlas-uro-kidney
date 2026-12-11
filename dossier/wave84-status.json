@@ -1,0 +1,9 @@
+{
+  "job": "URO-KIDNEY",
+  "assetId": "urn:qualia:anatomy:medical-atlas:urinary:adult-reference:adult-bilateral-kidneys-cortex-medullary-pyramids-minor-major-calyces-renal-pelvis-and-abdominal-ureters-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Synthetic bilateral adult kidneys, cutaway renal cortical and medullary anatomy, renal collecting systems, abdominal ureter courses and separate hilar arterial and venous reference segments in one metre frame. Exact controls and the named finite same-frame sources retain anatomically distinct physical lumen walls.",
+  "openScope": "Finite teaching endpoints at the abdominal ureters and the sampled renal hilar vessels. Intrarenal vascular microcirculation, aorta and vena cava, pelvic ureters and bladder are outside this specimen. The ureteric contraction is a prescribed geometrical demonstration. Clinical, privacy, live visitor and external validation holds remain. Whole-system 56-grid signs are contextual and can alias through thin walls. The physical lumen mesh and matched native section witnesses define the sampled paths. The right proximal signed grid has a measured lateral sampling shortcut through tissue. Its independently bounded distal field, true bilateral native section picks, shared positive overlap, and physically guarded route are provided. Exact surface replay identified two of 289 original right renal route edges that touched the physical boundary. The signed path uses a verified two-edge detour for each, in the unchanged field. The independent correction supersedes those two edges.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave74\\uro-bilateral-kidneys-calyces-r2"
+}
