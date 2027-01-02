@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1097472,
-    "path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-uro-kidney\\dist\\uro-kidney-hero-v2-emf.10d",
+    "path": "dist/uro-kidney-hero-v2-emf.10d",
     "sha256": "536a8b92ed49c385de2feb0a1befa07b9d5833d599e733d0a23c3da5f3b1a061"
   },
   "textures": {
     "asset_key": "inputs/uro-kidney-hero-v2-emf.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-uro-kidney\\dist\\uro-kidney-hero-v2.hmc",
+    "hmc_path": "dist/uro-kidney-hero-v2.hmc",
     "hmc_sha256": "a921a4d5324717e1e0f9b778f1fa33b71e02823dcbff36ce0285afc1597f53ba",
     "requested": 0,
     "resident": 0
