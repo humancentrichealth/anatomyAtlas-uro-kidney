@@ -1,0 +1,125 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.9951750040054321,
+      0.8999944925308228,
+      0.21507063508033752
+    ],
+    "bounds_min": [
+      -0.9987295269966125,
+      -0.9020610451698303,
+      -0.2175152748823166
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 3.841216564178467,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      -0.00177726149559021,
+      -0.0010332763195037842,
+      -0.0012223199009895325
+    ],
+    "colors": "absent-renderer-default",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 50,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT5",
+    "normals": "absent-renderer-derived",
+    "requested_camera_distance": 3.841216564178467,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 119992,
+    "vertex_count": 59982,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 1097472,
+    "path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-uro-kidney\\dist\\uro-kidney-hero-v2-emf.10d",
+    "sha256": "536a8b92ed49c385de2feb0a1befa07b9d5833d599e733d0a23c3da5f3b1a061"
+  },
+  "textures": {
+    "asset_key": "inputs/uro-kidney-hero-v2-emf.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\HumanCentricHealth\\anatomyAtlas-uro-kidney\\dist\\uro-kidney-hero-v2.hmc",
+    "hmc_sha256": "a921a4d5324717e1e0f9b778f1fa33b71e02823dcbff36ce0285afc1597f53ba",
+    "requested": 0,
+    "resident": 0
+  },
+  "views": [
+    {
+      "bytes": 707021,
+      "camera_distance_applied": 3.841216564178467,
+      "camera_distance_requested": 3.841216564178467,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        -0.00177726149559021,
+        -0.0010332763195037842,
+        -0.0012223199009895325
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 768,
+      "sha256": "5c233a5906b47bac32e9d7573e13ff4ad3b2a46840ba450b615d8845f21f187d",
+      "width": 768
+    },
+    {
+      "bytes": 668136,
+      "camera_distance_applied": 3.841216564178467,
+      "camera_distance_requested": 3.841216564178467,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.00177726149559021,
+        -0.0010332763195037842,
+        -0.0012223199009895325
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 768,
+      "sha256": "eee5617b664d64f225ab37408ab621e3c79000d464f3447d6af4e0289fbc071b",
+      "width": 768
+    },
+    {
+      "bytes": 710911,
+      "camera_distance_applied": 3.841216564178467,
+      "camera_distance_requested": 3.841216564178467,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        -0.00177726149559021,
+        -0.0010332763195037842,
+        -0.0012223199009895325
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 768,
+      "sha256": "c67864f579ca9be0c3f4f99add35ab9b0b4f1889deb2580f7f6aa5fdb0f630d1",
+      "width": 768
+    }
+  ]
+}
